@@ -41,6 +41,7 @@ export default function SchedulerEditor() {
             schedulerPreviewLink={`${origin}/{slug}`}
             nylasSessionsConfig={identitySettings}
             requiresSlug={true}
+            enableNotetaker={true}
             defaultSchedulerConfigState={{
               selectedConfiguration: {
                 requires_session_auth: false,

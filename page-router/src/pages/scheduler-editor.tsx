@@ -58,6 +58,7 @@ export default function SchedulerEditorPage({
             <DynamicNylasSchedulerEditor
               schedulerPreviewLink={`${origin}/{slug}`}
               requiresSlug={true}
+              enableNotetaker={true}
               nylasSessionsConfig={{
                 clientId: NYLAS_CLIENT_ID,
                 redirectUri: `${origin}/scheduler-editor`,
